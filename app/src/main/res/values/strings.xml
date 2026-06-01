@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">PlaylistMaker</string>
+    <string name="search_icon">Иконка поиска</string>
+    <string name="clear_icon">Очистить</string>
+    <string name="search">Поиск</string>
+    <string name="playlist">Плейлисты</string>
+    <string name="favorite">Избранное</string>
+    <string name="settings">Настройки</string>
+    <string name="back">Назад</string>
+    <string name="forward">Перейти</string>
+    <string name="dark_theme">Темная тема</string>
+    <string name="share_app">Поделиться приложением</string>
+    <string name="write_to_support">Написать в поддержку</string>
+    <string name="user_agreement">Пользовательское соглашение</string>
+    <string name="share_app_text">Оцени приложение Playlist Maker в Google Play!</string>
+    <string name="support_email_address">orlov1771@yandex.ru</string>
+    <string name="support_email_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="support_email_body">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="yandex_offer_url">https://yandex.ru/legal/practicum_offer/</string>
+    <string name="search_nothing_found">Ничего не нашлось</string>
+    <string name="searching">Введите строку для поиска</string>
+
+    <string name="button_playlist">Нажата кнопка «Плейлисты»</string>
+    <string name="button_favorite">Нажата кнопка «Избранное»</string>
+    <string name="no_email_client">Нет установленного почтового приложения</string>
+
+    <string name="search_history_title">Вы искали</string>
+    <string name="search_history_clear">Очистить историю</string>
+    <string name="playlists">Плейлисты</string>
+    <string name="add_playlist">Добавить плейлист</string>
+    <string name="no_playlists_yet">Нет плейлистов</string>
+    <string name="new_playlist">Новый плейлист</string>
+    <string name="add_playlist_cover">Добавить изображение плейлиста</string>
+    <string name="playlist_name_placeholder">Название</string>
+    <string name="playlist_description_placeholder">Описание</string>
+    <string name="create_button">Создать</string>
+    <string name="add_to_playlist">Добавить в плейлист</string>
+    <string name="add_to_favorites">Добавить в избранное</string>
+    <string name="favorite_list_is_empty">Ваша медиатека пуста</string>
+    <string name="nothing_found">Ничего не найдено</string>
+    <string name="duration">Длительность</string>
+</resources>
